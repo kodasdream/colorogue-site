@@ -1,3 +1,4 @@
+throw new Error('The page moved to kodasdream.github.io/colorogue/. Build it there: this repository only redirects.');
 // Builds the whole page: js/game-render.js (the game's own drawing code) and index.html. Run from anywhere:
 //   node src-bundle/build.mjs
 // It reads the game repository (and uses its esbuild); nothing is written there.
